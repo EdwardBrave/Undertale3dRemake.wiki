@@ -1,9 +1,13 @@
-<div class="p-6">.p-6</div>
-
-<details>
-  <summary class="btn"><a href="https://google.com">More</a><span class="dropdown-caret"></summary>
-  <div class="ml-3">Hidden text</div>
-  <div class="border p-3 ml-3">Hidden text</div>
-  <div class="border p-3 ml-3">Hidden text</div>
-  <div class="border p-3 ml-3">Hidden text</div>
-</details>
+<ul>
+  <li>texxt</li>
+  <li><details><summary><a href="https://google.com">TEXT</a></summary>
+    <ul>
+    <li>Hidden text</li>
+    <li>Hidden text</li>
+    <li>Hidden text</li>
+    <li>Hidden text</li>
+    </ul>
+  </details></li>
+  <li><details><summary><a href="https://google.com">TEXT</a></summary>
+  </details></li>
+</ul>
