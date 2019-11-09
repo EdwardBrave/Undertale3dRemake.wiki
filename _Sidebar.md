@@ -1,12 +1,9 @@
 <ul>
-  <li>texxt</li>
-  <li><details><summary><a href="https://google.com">TEXT</a></summary><ul>
-    <li>Hidden text</li>
-    <li>Hidden text</li>
-    <li>Hidden text</li>
-    <li>Hidden text</li>
-  </ul></details></li>
-  <li>[[test|dfgnm]]</li>
+    <li><details><summary>[[Home|Home]]</summary><ul>
+        <li><details><summary>[[new Page|new Page]]</summary><ul>
+                <li>Hidden text</li>
+        </ul></details></li>
+        <li>Hidden text</li>
+    </ul></details></li>
+    <li>[[new Page|new Page]]</li>
 </ul>
-
-[[test|test]]
