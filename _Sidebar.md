@@ -6,7 +6,7 @@
     <li>Hidden text</li>
     <li>Hidden text</li>
   </ul></details></li>
-  <li>[[test|test]]</li>
+  <li>[[test|dfgnm]]</li>
 </ul>
 
 [[test|test]]
