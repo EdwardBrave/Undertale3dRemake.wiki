@@ -1,1 +1,24 @@
 Information about management and development processes
+
+This project have shared with everyone who will be interest in it. We base our development process on powerful community to create it math faster and qualitatively. Also we decided to base the process on [[Scrum + Kanban technique|Development process]] that provides flexible end fast project creation on the little parts one by one. 
+
+### [[More about work process here|Development process]]
+### [[About teamwork and structure|Teamwork]]
+
+# Using services
+Also, we decided to use some additional services, to make development easier, faster, and much enjoyable.
+
+[**Discord**](https://discordapp.com/) - main communication server with flexible structure. Here developers, supporters and all fans on this magnificent game will be able to communicate, and exchange with their ideas. Our [discord server link](https://discordapp.com/) 
+
+**Github** - smart version control storage based on *git* system. All project are available in any time and from everywhere in the world, as lays on open source. In addition, it has many features for project improvement (like tabs "Wiki" or "issues").
+
+[**Trello**](https://trello.com/b/KSLPl1SO/undertale3d-remake) - service with free and flexible kanban sheets. It helps a lot with managing of development process, and shows its status during all development time for everyone. Our [trello sheet](https://trello.com/b/KSLPl1SO/undertale3d-remake). 
+
+*Trello columns:*
+- Project backlog - list of all defined and unfinished project tasks.
+- Sprint backlog - list of all described and distributed tasks of current sprint.
+- In progress - handling and solving of the current tasks. 
+- On test - already solved, and ready for test tasks.
+- Done - list of absolutely completed, and prepared to connection with alpha/beta build tasks.
+- Sprint DD.MM.YYYY - list of solved tasks that have already connected with the final build.
+
