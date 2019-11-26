@@ -1,6 +1,6 @@
 Information about management and development processes
 
-This project have shared with everyone who will be interest in it. We base our development process on powerful community to create it math faster and qualitatively. Also we decided to base the process on [[Scrum + Kanban technique|Development process]] that provides flexible end fast project creation on the little parts one by one. 
+This project is open for everyone who will be interested in it. As we posted our development process on such powerful community olny with purpose to produce it faster and better. The process is based on [[Scrum + Kanban technique|Development process]] that provides flexible end fast project performance, by dividing the whole task on smaller parts and execution of them one by one. 
 
 ### [[More about work process here|Development process]]
 ### [[About teamwork and structure|Teamwork]]
