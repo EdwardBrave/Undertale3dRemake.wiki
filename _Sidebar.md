@@ -1,5 +1,4 @@
 ### [[Home|Home]]
-- [[Concept|Concept]]
 - [[Community|Community]]
 - [[About|About]]
 
