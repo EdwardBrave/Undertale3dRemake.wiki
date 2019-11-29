@@ -1,6 +1,6 @@
 Information about management and development processes
 
-This project is open for everyone who will be interested in it. As we posted our development process on such powerful community olny with purpose to produce it faster and better. The process is based on [[Scrum + Kanban technique|Development process]] that provides flexible end fast project performance, by dividing the whole task on smaller parts and execution of them one by one. 
+This project is open for everyone who will be interested in it. As we posted our development process on such powerful community only with purpose to produce it faster and better. The process is based on [[Scrum + Kanban technique|Development process]] that provides flexible end fast project performance, by dividing the whole task on smaller parts and execution of them one by one. 
 
 ### [[More about work process here|Development process]]
 ### [[About teamwork and structure|Teamwork]]
@@ -22,3 +22,4 @@ Also, we decided to use some additional services, to make development easier, fa
 - Done - list of absolutely completed, and prepared to connection with alpha/beta build tasks.
 - Sprint DD.MM.YYYY - list of solved tasks that have already connected with the final build.
 
+[**Game Jolt**](https://gamejolt.com/) - popular platform for publishing any modes, remakes and indie games. It allow to publish games, information and news. All game builds will be deployed on [our Game Jolt page](https://gamejolt.com/).
