@@ -1,5 +1,5 @@
 # Life cycle
-The development process is based on [Scrum](https://www.scrum.org/resources/what-is-scrum) + [Kanban](https://kanbanize.com/kanban-resources/getting-started/what-is-kanban/) technique. In this case, it means that project requirements will be divided on single atomic tasks, and development - on sprints. So it will be month-long period, with complex set of tasks distributed between developers, after which we will see the result in working prototype of the game. The sprint cycle is pretty simple: 
+The development process is based on [Scrum](https://www.scrum.org/resources/what-is-scrum) + [Kanban](https://kanbanize.com/kanban-resources/getting-started/what-is-kanban/) technique. In this case, it means that project requirements will be divided on single atomic tasks, and development - on sprints. So it will be a long period, with complex set of tasks distributed between developers, after which we will see the result in working prototype of the game. The sprint cycle is pretty simple: 
 
 ![Screenshot_3](https://user-images.githubusercontent.com/24763272/69069666-89cee600-0a2f-11ea-840a-e9eb01a2a579.png)
 ## Planning
@@ -13,3 +13,4 @@ When all, finally, will be successfully realized and tested, we will build creat
 
 ### [[About additional services, to make the development easier and faster|Management]]
 ### [[About teamwork and structure|Teamwork]]
+### [[About sprints planning|Planning]]
