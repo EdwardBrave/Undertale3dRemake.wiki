@@ -5,9 +5,9 @@
 ### [[Management|Management]]
 - [[Teamwork|Teamwork]]
 - [[Development process|Development process]]
-- [[Planning|Planning]]
-<ul><li><details><summary>[[Sprints|Sprints]]</summary>
-        <div>[[0. Start of development|0. Start of development]]</div>
+<ul><li><details><summary>[[Planning|Planning]]</summary>
+        <div>[[1. The Story and main menu|1. The Story and main menu]]</div>
+        <div>[[2. ...|2. ...]]</div>
 </details></li></ul>
 
 ### [[Game design doc|Game design doc]]
