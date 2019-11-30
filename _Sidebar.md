@@ -29,8 +29,6 @@
 - [[UI Design|UI Design]]
 
 ### [[Technical specification|Technical specification]]
-- [[Development environment|Development environment]]
-- [[Platform requirements|Development environment]]
 - [[Architecture design|Architecture design]]
 - [[Functional requirements|Functional requirements]]
 - [[Other requirements|Other requirements]]
