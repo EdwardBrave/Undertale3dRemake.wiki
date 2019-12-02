@@ -26,7 +26,12 @@
 
 ### [[Interface|Interface]]
 - [[UX Design|UX Design]]
-- [[UI Design|UI Design]]
+<ul>
+    <li><details><summary>[[UI Design|UI Design]]</summary><ul>
+        <li>[[The story|UI The story]]</li>
+        <li>[[Main menu|UI Main menu]]</li>
+    </ul></details></li>
+</ul>
 
 ### [[Technical specification|Technical specification]]
 - [[Architecture design|Architecture design]]
