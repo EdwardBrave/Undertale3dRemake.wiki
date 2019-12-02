@@ -29,7 +29,7 @@
 <ul>
     <li><details><summary>[[UI Design|UI Design]]</summary><ul>
         <li>[[The story|UI The story]]</li>
-        <li>[[Main menu|UI Main menu]]</li>
+        <li>[[Start menu|UI start menu]]</li>
     </ul></details></li>
 </ul>
 
