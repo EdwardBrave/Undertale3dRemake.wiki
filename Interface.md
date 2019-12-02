@@ -5,7 +5,7 @@ Here described all of user interfaces, user experiences and recommendations to i
 The interface will be realizing in minimalistic material design with fluent design elements. Some of interfaces will be built in a game environment. And, of course, canonical interfaces will be ported safely but with some new features.
 
 ### [[More about UX|UX Design]]
-### [[More about UI|UX Design]]
+### [[More about UI|UI Design]]
 
 ## References
 ![material-design-01](http://www.subtraction.com/wp-content/uploads/2014/11/2014-11-19-material-design-03.jpg)
