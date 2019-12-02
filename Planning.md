@@ -16,6 +16,8 @@ All stages and dependencies shown below:
 
 # List of planned sprints
 
+[Progress table](https://docs.google.com/spreadsheets/d/1ppZ5aZfFtIBESpPsOqgIGHR5jsSFhKCHcWAlKNxeCbY/edit?usp=sharing)
+
 | Sprint description | Start date | End date  |
 |--------------------|------------|---------- |
 | [The Story and main menu](https://github.com/EdwardBrave/undertale3DRemake/wiki/1.-The-Story-and-main-menu) | 02.12.2019 | 12.01.2020|
