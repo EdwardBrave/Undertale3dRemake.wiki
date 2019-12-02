@@ -1,0 +1,1 @@
+Here described information about software architecture decisions, structure diagrams and dependencies.
