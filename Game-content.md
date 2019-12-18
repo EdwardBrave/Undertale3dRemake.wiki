@@ -1,4 +1,4 @@
-Here are placed all no-code materials and assets of project like images, models, animations, sounds, icons, videos, particles etc.
+Here are placed all no-code materials and assets of the project, like: images, models, animations, sounds, icons, videos, particles, etc.
 
 # Categories
 
