@@ -1,4 +1,4 @@
-Here collected all information about code. The description of project architecture, approved solutions, game structure, created mechanics, using frameworks, game porting and everything related to engine or code.
+Here are collected all information about the programming code. Description of project architecture, approved solutions, game structure, created mechanics, used frameworks, game porting and everything related to engine or code.
 
 # Development environment
 Unity/C# + Entitas ECS + JetBrains Reader
