@@ -1,8 +1,8 @@
-Here described all of user interfaces, user experiences and recommendations to its realization.
+Here are described all user's interfaces, experiences, and recommendations to its realization.
 
 # About UX/UI design
 
-The interface will be realizing in minimalistic material design with fluent design elements. Some of interfaces will be built in a game environment. And, of course, canonical interfaces will be ported safely but with some new features.
+The interface will be realized in minimalistic material design with fluent design elements. Some of them will be built in the game environment. And, of course, canonical interfaces will be ported safely, but with some new and interesting features.
 
 ### [[More about UX|UX Design]]
 ### [[More about UI|UI Design]]
