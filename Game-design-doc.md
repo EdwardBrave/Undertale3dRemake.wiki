@@ -1,4 +1,4 @@
-Here you can find a description and explanation of the all game mechanics, features, systems, stories, characters, its cooperation and balance.
+Here you can find a description and explanation of all game mechanics, features, systems, stories, characters and its cooperation, and also the game balance.
 
 ![001](https://user-images.githubusercontent.com/24763272/69898595-2cf2fa00-1364-11ea-853b-95c7f65038cd.png)
 
