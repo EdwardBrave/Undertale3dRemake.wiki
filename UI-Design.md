@@ -1,4 +1,4 @@
-Here described all game interfaces and tips about their look and implementation.
+Here are described all game interfaces as far as tips about their look and implementation.
 
 # Interfaces 
 
