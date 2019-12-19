@@ -1,17 +1,17 @@
-Here describing all plans of project development.
+Here are described all plans for project development.
 
 # Sprint planning
 
 Every [[sprint|Development process]] lasts about 6 weeks and divides into 4 stages:
-- **Planning** starts the sprint and lasts about 4 days. It ends when the sprint tasks selected and described.
-- **Development** starts right after planning. For the next 4 weeks, developers will be solving the tasks from sprint backlog.
-- **Testing** starts on half of development and last almost until the end of the sprint. It includes:
-  - **Alpha-testing** lasts from **Testing** start and to the **Development** end. On this sub-stage, developers will create alpha-builds for [[supporters|Teamwork]] and collect feedbacks about solutions. Parallel to it, developers will be fixing bugs.
-  - **Beta-testing** starts after the end of the **Development** and lasts about 4 days. On this sub-stage developers will create beta-builds for [[supporters and helpers|Teamwork]] and collect new feedbacks.
-- **Build** start after **Development** and lasts until the end of the sprint. At this stage, developers will prepare for deploying the project and also will be fixing bugs. It has one sub-stage:
-  - **Deploy** is the last 2 days of **build**. At this time, developers, finally, will deploy the results of hard work.
+- **Planning** starts the sprint and lasts about 4 days. It ends when all sprint tasks are selected and described.
+- **Development** starts right after planning. For the next 4 weeks, developers solve tasks from sprint backlog.
+- **Testing** starts in the second half of the development period and lasts almost until the end of the sprint. It includes:
+  - **Alpha-testing** starts with the start of **Testing** stage and lasts to the end of **Development** stage. On this sub-stage, developers create alpha-builds for [[supporters|Teamwork]] and collect feedbacks about solutions. Parallel to these tasks, developers also fix bugs.
+  - **Beta-testing** starts right after the end of the **Development** stage and lasts about 4 days. On this sub-stage developers creates the beta-builds for [[supporters and helpers|Teamwork]] and collect new feedbacks.
+- **Build** start after the **Development** stage and due until the end of the sprint. At this stage, developers prepare to deploy the project and also fix bugs. It has one sub-stage:
+  - **Deploy** is the last 2 days of the **build** stage. At this time, developers, finally, deploy the results of hard, 6 weeks work of all team.
 
-All stages and dependencies are shown below:
+All stages and their dependencies are shown below:
 ![gantt diagram2](https://user-images.githubusercontent.com/24763272/69887097-eb276c80-12ed-11ea-922f-b442d8b2d61f.png)
 
 # List of planned sprints
@@ -22,4 +22,3 @@ All stages and dependencies are shown below:
 |--------------------|------------|---------- |
 | [The Story and main menu](https://github.com/EdwardBrave/undertale3DRemake/wiki/1.-The-Story-and-main-menu) | 02.12.2019 | 12.01.2020|
 |-------------------|------------|---------- |
-
