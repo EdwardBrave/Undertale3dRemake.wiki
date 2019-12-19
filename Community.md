@@ -8,7 +8,7 @@ For fast and comfortable sharing of the game builds, it's used the popular platf
 
 Our community divides on special roles, for better communication experience and project development.
 
-**everyone** - every interested in project person, who follows its' life.
+**everyone** - every interested in project person, who follows its life.
 
 *opportunities:* access to view the repository and public documentation, entrance to public channels and conversations, ability to play in public deployed game builds.
 
