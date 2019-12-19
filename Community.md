@@ -1,28 +1,29 @@
 ![001](https://user-images.githubusercontent.com/24763272/69874961-03cf5c80-12c5-11ea-8b7d-e6436c973292.jpg)
 
-We looked for a place, where we can exchange ideas, memes (of course 😏) and problems together and we find [**Discord**](https://discordapp.com/) - main communication server with flexible structure. Here all fans of this magnificent game will be able to communicate, and exchange with their experience and thoughts. Our [discord server link.](https://discordapp.com/) 
+Each project requires the place, where all community can exchange ideas, memes (of course 😏) and problems together. This project isn't an exception. For this purpose is used [**Discord**](https://discordapp.com/) - main communication server with a flexible structure. Here all fans of this magnificent game will be able to communicate and exchange with their experience and thoughts. Our [discord server link.](https://discordapp.com/) 
 
-For fast and comfort sharing the game we are using popular platform for publishing any modes, remakes and indie games - [**Game Jolt**](https://gamejolt.com/). All game builds will be deployed on [our Game Jolt page](https://gamejolt.com/).
+For fast and comfortable sharing of the game builds, it's used the popular platform for publishing any modes, remakes and indie games - [**Game Jolt**](https://gamejolt.com/). All game builds will be deployed on [our Game Jolt page](https://gamejolt.com/).
 
 ## Discord roles
 
-Our community divided on special roles for better communication experience and the project development.
+Our community divides on special roles, for better communication experience and project development.
 
-**everyone** - every interest person who follow the project life.
-*opportunities:* access to read the repository, public documentation, enter to public channels and conversations, play in public deployed game builds.
+**everyone** - every interested in project person, who follows its' life.
 
-**helper** - interest person who sometimes (1-3 times per month) help with project development: looking for required items, create game content, advertises the project etc.
+*opportunities:* access to view the repository and public documentation, entrance to public channels and conversations, ability to play in public deployed game builds.
 
-*opportunities:* - same as previous and have access to beta-test channel, private polls about the project solutions, and beta deployed build (2-4 days earlier than deploy).
+**helper** - interested in developing process person, who helps sometimes (1-3 times per month) with project development as: looking for required items, creating of game content, advertising the project, etc.
 
-**supporter** - relay fan of the project who regularly (several times per week) helps like **helper** and also may test the alpha builds, create bug reports, make a pool requests to repository. 
+*opportunities:* - same as **everyone** and additional access to beta-test channel, private polls about the project solutions, and beta deployed build (2-4 days earlier than public deploy).
 
-*opportunities:* same as previous and have access to game-dev and alpha-test channels, alpha-test builds(1-2 weeks earlier than public deploy), private conversations with **developers** about further development of the project, propose ideas and easter eggs.
+**supporter** - the real fan of the project who regularly (several times per week) helps like a **helper** and also may test the alpha builds, create bug reports, and make a pool requests into the repository. 
 
-**Admin/moderator** - manage the server channels, keep order, work with community and collect feedback for make the project better. 
+*opportunities:* same as **helper** but also access to game-dev and alpha-test channels, alpha-test builds (1-2 weeks earlier than public deploy), private conversations with **developers** about the further development of the project, propose ideas, easter eggs, etc.
 
-*opportunities:* same as previous and have access to all server channels and latest news. 
+**Admin/moderator** - person who manages the work of server channels, keeps there order, works with the community, collects feedback for making the project better, etc.
 
-**developer** - realize the main part of tasks and ideas, collect and connect the work of others with main part of project, create and manage the game builds.
+*opportunities:* same as **supporter** as well as access to rule all server channels and know the latest news. 
 
-*opportunities:* same as previous and have access to internal development conversations, repository and documentation access.
+**developer** - person who realizes the main part of tasks and ideas, collects and connects the work of others with the main part of the project, creates and manages the game builds, etc.
+
+*opportunities:* same as **admin/moderator** and additional access to internal development conversations, repository, and documentation correction or writing.
