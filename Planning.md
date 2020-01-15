@@ -21,5 +21,5 @@ All stages and their dependencies are shown below:
 | Sprint description | Start date | End date  |
 |--------------------|------------|---------- |
 | [The Story and main menu](https://github.com/EdwardBrave/undertale3DRemake/wiki/1.-The-Story-and-main-menu) | 02.12.2019 | 12.01.2020|
-| [First 3D game goom](https://github.com/EdwardBrave/undertale3DRemake/wiki/2.-First-3D-game-goom) | 13.01.2020 | 23.02.2020|
+| [First 3D game room](https://github.com/EdwardBrave/undertale3DRemake/wiki/2.-First-3D-game-room) | 13.01.2020 | 23.02.2020|
 |-------------------|------------|---------- |
