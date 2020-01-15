@@ -7,7 +7,7 @@
 - [[Development process|Development process]]
 <ul><li><details><summary>[[Planning|Planning]]</summary>
         <div>[[1. The Story and main menu|1. The Story and main menu]]</div>
-        <div>[[2. First 3D game goom|2. First 3D game goom]]</div>
+        <div>[[2. First 3D game room|2. First 3D game room]]</div>
         <div>[[3. ...|3. ...]]</div>
 </details></li></ul>
 
