@@ -1,0 +1,1 @@
+List of all functional requirements for the project. Here described all game mechanics from the technical point of view
