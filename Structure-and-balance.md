@@ -7,6 +7,14 @@ In the game, the user will meet and interact (spare/fight) with monsters. In the
 * finance balance in shops and bargain with some monsters
 * movement speed for comfort explore
 
+The balance has the most effect in the battle mode:
+* game characters parameters
+* buffs / debuffs
+* items with effects
+* XP
+* monsters behavior
+* hits with damage/heal/effect formulas
+
 ## Player XP balance
 
 ... in progress
