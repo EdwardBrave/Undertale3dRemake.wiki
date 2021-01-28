@@ -12,10 +12,6 @@ Our community divides on special roles, for better communication experience and 
 
 *opportunities:* access to view the repository and public documentation, entrance to public channels and conversations, ability to play in public deployed game builds.
 
-**helper** - interested in developing process person, who helps sometimes (1-3 times per month) with project development as: looking for required items, creating of game content, advertising the project, etc.
-
-*opportunities:* - same as **everyone** and additional access to beta-test channel, private polls about the project solutions, and beta deployed build (2-4 days earlier than public deploy).
-
 **supporter** - the real fan of the project who regularly (several times per week) helps like a **helper** and also may test the alpha builds, create bug reports, and make a pool requests into the repository. 
 
 *opportunities:* same as **helper** but also access to game-dev and alpha-test channels, alpha-test builds (1-2 weeks earlier than public deploy), private conversations with **developers** about the further development of the project, propose ideas, easter eggs, etc.
