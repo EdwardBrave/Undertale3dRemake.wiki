@@ -22,5 +22,5 @@ All stages and their dependencies are shown below:
 |--------------------|------------|---------- |
 | [The Story and main menu](https://github.com/EdwardBrave/undertale3DRemake/wiki/1.-The-Story-and-main-menu) | 02.12.2019 | 12.01.2020|
 | [First 3D game room](https://github.com/EdwardBrave/undertale3DRemake/wiki/2.-First-3D-game-room) | 08.06.2020 | 19.07.2020|
-|[Meet with flowey](https://github.com/EdwardBrave/undertale3DRemake/wiki/3.-Meet-with-flowey) |20.07.2020 | 18.10.2020|
+|[Meet with flowey](https://github.com/EdwardBrave/undertale3DRemake/wiki/3.-Meet-with-flowey) |25.02.2021 | 07.04.2021|
 |--------------------|------------|---------- |
