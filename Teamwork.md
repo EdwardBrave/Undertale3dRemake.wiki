@@ -9,7 +9,7 @@ As this project has different types of main tasks, we divided creators into thre
 
 **Admins/moderators** manage the discord server, talk with the community, create events, voting, public news and handle feedback of the project.
 
-**Supporters/helpers** - active part of the community that creates the parts of the game content, and helps to make the whole game much better. Supporters and helpers have an opportunity to correct the project and introduce new ideas and also tests the alpha and beta project builds respectively.
+**Supporters** - active part of the community that creates the parts of the game content, and helps to make the whole game much better. Supporters and helpers have an opportunity to correct the project and introduce new ideas and also tests the alpha and beta project builds respectively.
 
 ### [[More about work process here|Development process]]
 ### [[About additional services, to make the development easier and faster|Management]]
