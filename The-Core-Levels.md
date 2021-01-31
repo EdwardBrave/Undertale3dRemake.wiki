@@ -1,0 +1,1 @@
+![The Core](https://user-images.githubusercontent.com/24763272/106380412-be238d80-63ba-11eb-9e01-608d69664d84.png)
