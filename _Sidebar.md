@@ -27,9 +27,8 @@
 </ul>
 
 ### [[Interface|Interface]]
-- [[UX Design|UX Design]]
 <ul>
-    <li><details><summary>[[UI Design|UI Design]]</summary><ul>
+    <li><details><summary>[[UI Design List|UI Design List]]</summary><ul>
         <li>[[The story|UI The story]]</li>
         <li>[[Start menu|UI start menu]]</li>
     </ul></details></li>
