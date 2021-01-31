@@ -14,11 +14,9 @@
 
 ### [[Game design doc|Game design doc]]
 - [Story and setting](https://undertale.fandom.com/wiki/Category:Plot_Elements)
+- [[Structure and balance|Structure and balance]]
 <ul>
     <li><details><summary>[[Game process|Game process]]</summary><ul>
-        <li>. . .</li>
-    </ul></details></li>
-    <li><details><summary>[[Structure and balance|Structure and balance]]</summary><ul>
         <li>. . .</li>
     </ul></details></li>
     <li><details><summary>[[Level design|Level design]]</summary><ul>
