@@ -9,7 +9,7 @@
         <div>[[1. The Story and main menu|1. The Story and main menu]]</div>
         <div>[[2. First 3D game room|2. First 3D game room]]</div>
         <div>[[3. Meet with flowey|3. Meet with flowey]]</div>
-        <div>[[3. ...|3. ...]]</div>
+        <div>[[N. ...|N. ...]]</div>
 </details></li></ul>
 
 ### [[Game design doc|Game design doc]]
