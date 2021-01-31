@@ -68,3 +68,8 @@
 - [Characters](https://undertale.fandom.com/wiki/Category:Characters)
 - [Items](https://undertale.fandom.com/wiki/Category:Items)
 - [Locations](https://undertale.fandom.com/wiki/Category:Locations)
+<ul>
+    <li><details><summary>[[Tools|Tools]]</summary><ul>
+        <li>[[. . .|. . .]]</li>
+    </ul></details></li>
+</ul>
