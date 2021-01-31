@@ -35,20 +35,24 @@
 </ul>
 
 ### [[Technical specification|Technical specification]]
-- [[Architecture design|Architecture design]]
-- [[Functional requirements|Functional requirements]]
-- [[Other requirements|Other requirements]]
-- [[Testing|Testing]]
+<ul>
+    <li>[[Architecture design|Architecture design]]</li>
+    <li><details><summary>[[Functional requirements|Functional requirements]]</summary><ul>
+        <li>. . .</li>
+    </ul></details></li>
+    <li><details><summary>[[Other requirements|Other requirements]]</summary><ul>
+        <li>. . .</li>
+    </ul></details></li>
+    <li>[[Testing|Testing]]</li>
+</ul>
 
 ### [[Game content|Game content]]
+- [[Audio materials|Audio materials]]
 <ul>
     <li><details><summary>[[2D content|2D content]]</summary><ul>
         <li>. . .</li>
     </ul></details></li>
     <li><details><summary>[[3D content|3D content]]</summary><ul>
-        <li>. . .</li>
-    </ul></details></li>
-    <li><details><summary>[[Audio materials|Audio materials]]</summary><ul>
         <li>. . .</li>
     </ul></details></li>
     <li><details><summary>[[Shaders and VFX|Shaders and VFX]]</summary><ul>
@@ -57,3 +61,6 @@
 </ul>
 
 ### [[Other|Other]]
+- [Characters](https://undertale.fandom.com/wiki/Category:Characters)
+- [Items](https://undertale.fandom.com/wiki/Category:Items)
+- [Locations](https://undertale.fandom.com/wiki/Category:Locations)
