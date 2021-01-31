@@ -20,7 +20,13 @@
         <li>. . .</li>
     </ul></details></li>
     <li><details><summary>[[Level design|Level design]]</summary><ul>
-        <li>. . .</li>
+        <li>[[Ruins Levels|Ruins Levels]]</li>
+        <li>[[Snowdin Levels|Snowdin Levels]]</li>
+        <li>[[Waterfall Levels|Waterfall Levels]]</li>
+        <li>[[True Lab Levels|True Lab Levels]]</li>
+        <li>[[Hotland Levels|Hotland Levels]]</li>
+        <li>[[The Core Levels|The Core Levels]]</li>
+        <li>[[New Home Levels|New Home Levels]]</li>
     </ul></details></li>
 </ul>
 
