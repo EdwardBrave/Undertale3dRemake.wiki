@@ -15,18 +15,4 @@ The balance has the most effect in the battle mode:
 * monsters behavior
 * hits with damage/heal/effect formulas
 
-## Player XP balance
-
-... in progress
-
-## Items
-
-... in progress
-
-## Characters
-
-... in progress
-
-## Effects (buffs, debuffs, area..)
-
-... in progress
+## [Sheet of Characters, Items, Effects and balance](https://docs.google.com/spreadsheets/d/1K3V5-Z37iWSWeuTzA4kCO_RJtbPx6JGV7l4pfr4v3Fg/edit#gid=0)
